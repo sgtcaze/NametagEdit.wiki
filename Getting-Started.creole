@@ -1,12 +1,12 @@
-==Install: Plugin
+==Install Plugin
 
-==Setup: Plugin
+==Setup Plugin
 
-==Creating: Groups
+==Creating Groups
 
-==Creating: Permissions
+==Creating Permissions
 
-==Creating: Prefix and/or Suffix
+==Creating Prefix and/or Suffix
 
 ==Sorting
 
