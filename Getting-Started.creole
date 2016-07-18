@@ -1,6 +1,6 @@
 ==Install Plugin
-Download the latest version from our [[Jenkins CI Builder|http://ci.playmc.cc/job/NametagEdit/lastSuccessfulBuild/artifact/target/NametagEdit.jar]].
-Upload into `plugins/` directory of your Minecraft Server via a Web-Based FTP or FileZilla.
+* Download the latest version from our [[Jenkins CI Builder|http://ci.playmc.cc/job/NametagEdit/lastSuccessfulBuild/artifact/target/NametagEdit.jar]].
+* Upload into plugins/ directory of your Minecraft Server via a Web-Based FTP or FileZilla.
 
 
 //**Notes:** If you're using any versions from our [[Bukkit Dev|http://dev.bukkit.org/bukkit-plugins/nametagedit/]] page. These are **UNSUPPORTED**.//
