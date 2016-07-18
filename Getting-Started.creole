@@ -5,7 +5,23 @@ Download the latest version from our [[Jenkins CI Builder|http://ci.playmc.cc/jo
 //**Notes:** If you're using any versions from our [[Bukkit Dev|http://dev.bukkit.org/bukkit-plugins/nametagedit/]] page. These are **UNSUPPORTED**.//
 
 ==Setup Plugin
-===Setting Up Flatfile System
+//Setting Up Flatfile System//
+By default, you're already using a Flatfile System.
+
+//Setting Up MySQL Database//
+Most shared hosting or dedicated servers will have MySQL Server installed and you can connect to it via NametagEdit.
+
+Open: config.yml
+```
+MySQL:
+  Enabled: true
+  Hostname: Change to your MySQL Hostname
+  Port: 3306
+  Username: Change to your MySQL Username
+  Password: Change to your MySQL Password
+  Database: Change to your MySQL Database
+```
+Make sure they're no spaces.
 
 ==Creating Groups
 
