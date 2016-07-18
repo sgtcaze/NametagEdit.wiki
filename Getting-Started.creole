@@ -1,6 +1,7 @@
 ==Install Plugin
 * Download the latest version from our [[Jenkins CI Builder|http://ci.playmc.cc/job/NametagEdit/lastSuccessfulBuild/artifact/target/NametagEdit.jar]].
 * Upload into plugins/ directory of your Minecraft Server via a Web-Based FTP or FileZilla.
+* Restart your server, and let the config files generate.
 
 
 //**Notes:** If you're using any versions from our [[Bukkit Dev|http://dev.bukkit.org/bukkit-plugins/nametagedit/]] page. These are **UNSUPPORTED**.//
@@ -13,7 +14,9 @@ By default, you're already using a Flatfile System.
 
 //**Setting Up MySQL Database**//
 
-Most shared hosting or dedicated servers will have MySQL Server installed and you can connect to it via NametagEdit.
+Most shared hosting or dedicated servers will have MySQL Server installed and you can connect to it via NametagEdit. 
+
+Ideally, If you're running a BungeeCord Network, you will likely want to use this method. However, it's not required, and you would need to upload the same files to each server where you want the groups to be the same.
 
 Open: config.yml
 ```
@@ -25,7 +28,8 @@ MySQL:
   Password: Change to your MySQL Password
   Database: Change to your MySQL Database
 ```
-Make sure they're no spaces.
+
+//Once configured. Restart your server for the changes to take effect. This will create the tables on your MySQL Database, confirm that have been created by remotely connecting to your MySQL Server with directly or via phpMyAdmin, a Web-Based tool provided by your host.//
 
 ==Creating Groups
 
