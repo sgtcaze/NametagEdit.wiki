@@ -1,5 +1,3 @@
-== Commands
-
 | Command | Parameters | Description |
 | nte | N/A | Displays all available command arguments |
 | nte | debug | Displays debug information |
