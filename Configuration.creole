@@ -1,4 +1,3 @@
-== Configuration
 Three configurable files will be generated if they do not exist. They are: "config.yml", "groups.yml" and "players.yml".
 
 === config.yml
