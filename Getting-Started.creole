@@ -8,6 +8,6 @@
 
 ==Creating: Prefix and/or Suffix
 
-==Correct Order
+==Sorting
 
 ==Setup Permissions
