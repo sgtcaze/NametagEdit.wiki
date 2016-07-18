@@ -1,3 +1,1 @@
-# Incompatible Plugins
-
 Soon
