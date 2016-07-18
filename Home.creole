@@ -1,0 +1,3 @@
+Welcome to the NametagEdit wiki!
+
+| [[Commands|https://github.com/sgtcaze/NametagEdit/wiki/Commands]] | [[Configuration|https://github.com/sgtcaze/NametagEdit/wiki/Configuration]] | [[Permissions|https://github.com/sgtcaze/NametagEdit/wiki/Permissions]] |[[Developers|https://github.com/sgtcaze/NametagEdit/wiki/Developers]] |
