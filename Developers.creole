@@ -1,3 +1,5 @@
+== API and Developers
+
 To use the NametagEdit API, you have 2 choices: reference NametagEdit in your libraries, or use Maven.
 
 == Maven

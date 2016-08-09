@@ -1,3 +1,5 @@
+== Permissions
+
 | Permission | Description |
 | nametagedit.use | Allows a player to use the NametagEdit plugin |
 | nametagedit.reload | Allows a user to reload the plugin's data |
